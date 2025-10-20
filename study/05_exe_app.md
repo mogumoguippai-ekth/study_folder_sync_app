@@ -3,15 +3,18 @@
 最も一般的で使いやすいツールです。
 
 1. PyInstallerのインストール
-'pip install pyinstaller'
+`pip install pyinstaller`
 
 2. exeファイルの作成
 プロジェクトディレクトリで以下のコマンドを実行：
-'# 基本的なexe作成'
-'p'yinstaller main.py'
-''
-'# より詳細なオプション付き（推奨）'
-'pyinstaller --onefile --windowed --name="フォルダ同期アプリ" main.py'
+```
+# 基本的なexe作成
+`pyinstaller main.py`
+
+# より詳細なオプション付き（推奨）
+```
+pyinstaller --onefile --windowed --name="フォルダ同期アプリ" main.py
+```
 
 3. オプションの説明
 * --onefile: 単一のexeファイルを作成
@@ -29,14 +32,18 @@ desktop_app/
 
 ## 🔧 より高度な設定
 specファイルを使用した詳細設定
-'# specファイルを生成'
-'pyinstaller --onefile --windowed main.py'
-''
-'# 生成されたspecファイルを編集して再実行'
-'pyinstaller フォルダ同期アプリ.spec'
+```
+# specファイルを生成
+pyinstaller --onefile --windowed main.py
+
+# 生成されたspecファイルを編集して再実行
+pyinstaller フォルダ同期アプリ.spec
+```
 
 アイコンの追加
-'pyinstaller --onefile --windowed --icon=icon.ico --name="フォルダ同期アプリ" main.py'
+```
+pyinstaller --onefile --windowed --icon=icon.ico --name="フォルダ同期アプリ" main.py
+```
 
 ## 📝 実行手順
 1. PyInstallerをインストール
